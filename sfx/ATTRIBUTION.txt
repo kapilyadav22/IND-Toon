@@ -1,0 +1,15 @@
+Sound Effects (SFX) Library — Attribution
+=========================================
+1. Procedural Horror & Cartoon SFX (11 files):
+   - Generated offline with make_sfx.py (thunder, heartbeat, car_pass, door_creak,
+     wind_gust, bell_toll, footsteps, boom_hit, boing, slide_whistle, pop).
+   - No copyright restrictions.
+
+2. wyzowl/sfx-kit (104 studio animation & video SFX, fx_*.wav):
+   - Source: https://github.com/wyzowl/sfx-kit
+   - License: CC0 1.0 Universal (Public Domain Dedication)
+
+3. Robj1925/free-sfx-library (192 nature, footstep, creature, magic, vocal,
+   weird, hit, drums, wood/metal, world, alert & jingle SFX, cc0_*.*):
+   - Source: https://github.com/Robj1925/free-sfx-library
+   - License: CC0 1.0 Universal (Public Domain Dedication)

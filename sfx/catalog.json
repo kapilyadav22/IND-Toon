@@ -1,0 +1,2074 @@
+[
+  {
+    "file": "cc0_alert_alarm_1.ogg",
+    "title": "Alarm 1",
+    "category": "alert",
+    "description": "Alert · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_alert_alarm_2.ogg",
+    "title": "Alarm 2",
+    "category": "alert",
+    "description": "Alert · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_alert_alarm_3.ogg",
+    "title": "Alarm 3",
+    "category": "alert",
+    "description": "Alert · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_alert_alarm_4.ogg",
+    "title": "Alarm 4",
+    "category": "alert",
+    "description": "Alert · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_alert_buzzer_wrong_1.ogg",
+    "title": "Buzzer Wrong 1",
+    "category": "alert",
+    "description": "Alert · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_alert_buzzer_wrong_2.ogg",
+    "title": "Buzzer Wrong 2",
+    "category": "alert",
+    "description": "Alert · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_alert_buzzer_wrong_3.ogg",
+    "title": "Buzzer Wrong 3",
+    "category": "alert",
+    "description": "Alert · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_alert_buzzer_wrong_4.ogg",
+    "title": "Buzzer Wrong 4",
+    "category": "alert",
+    "description": "Alert · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "fx_booms_and_bass_bass_808_long.wav",
+    "title": "808-style bass, long",
+    "category": "booms-and-bass",
+    "description": "A long 808-style bass that slides down to F at the end.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_booms_and_bass_bass_808_medium.wav",
+    "title": "808-style bass, medium",
+    "category": "booms-and-bass",
+    "description": "An 808-style bass that rings on: a tuned bass kick on C.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_booms_and_bass_bass_808_short.wav",
+    "title": "808-style bass, short",
+    "category": "booms-and-bass",
+    "description": "A short, punchy 808-style bass: a tuned bass kick on C.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_booms_and_bass_bass_rumble_long.wav",
+    "title": "Rumble, long",
+    "category": "booms-and-bass",
+    "description": "A long, deep rumble: a quake building and settling.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_booms_and_bass_bass_rumble_medium.wav",
+    "title": "Rumble, medium",
+    "category": "booms-and-bass",
+    "description": "A low rumble of about three seconds: distant thunder, the ground shaking.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_booms_and_bass_bass_rumble_short.wav",
+    "title": "Rumble, short",
+    "category": "booms-and-bass",
+    "description": "A quick low rumble, rolling in and away.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_booms_and_bass_bass_sub_drop_long.wav",
+    "title": "Sub drop, long",
+    "category": "booms-and-bass",
+    "description": "A long sub drop of about four seconds, sinking slowly away.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_booms_and_bass_bass_sub_drop_medium.wav",
+    "title": "Sub drop, medium",
+    "category": "booms-and-bass",
+    "description": "A sub drop of about two seconds: deep and falling, felt more than heard.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_cinematic_hits_cinematic_drum_big.wav",
+    "title": "Cinematic drum hit, big",
+    "category": "cinematic-hits",
+    "description": "A giant drum struck hard: the crack of the stick and a big, deep boom.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_cinematic_hits_cinematic_drum_massive.wav",
+    "title": "Cinematic drum hit, massive",
+    "category": "cinematic-hits",
+    "description": "A colossal drum hit: a crack, then a huge boom sinking into a vast hall.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_cinematic_hits_cinematic_metal_big.wav",
+    "title": "Cinematic metal hit, big",
+    "category": "cinematic-hits",
+    "description": "A big metal hit: a deep clang of steel ringing on.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_cinematic_hits_cinematic_metal_massive.wav",
+    "title": "Cinematic metal hit, massive",
+    "category": "cinematic-hits",
+    "description": "A massive metal hit: a great steel beam struck, its clang ringing into a vast hall.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_cinematic_hits_cinematic_slam_big.wav",
+    "title": "Cinematic slam, big",
+    "category": "cinematic-hits",
+    "description": "A big slam: a heavy wooden door crashing shut in a hall.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_cinematic_hits_cinematic_slam_massive.wav",
+    "title": "Cinematic slam, massive",
+    "category": "cinematic-hits",
+    "description": "A massive slam: a huge door crashing shut, its frame rattling, the hall booming.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_cinematic_hits_cinematic_thunder_big.wav",
+    "title": "Cinematic thunderclap, big",
+    "category": "cinematic-hits",
+    "description": "A thunderclap: a sharp crack and a rolling rumble.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_cinematic_hits_cinematic_thunder_massive.wav",
+    "title": "Cinematic thunderclap, massive",
+    "category": "cinematic-hits",
+    "description": "A massive thunderclap overhead: a crack tearing into a long, deep roll.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_bat_flap_1.ogg",
+    "title": "Bat Flap 1",
+    "category": "creature",
+    "description": "Creature · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_bat_flap_2.ogg",
+    "title": "Bat Flap 2",
+    "category": "creature",
+    "description": "Creature · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_bat_flap_3.ogg",
+    "title": "Bat Flap 3",
+    "category": "creature",
+    "description": "Creature · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_bat_flap_4.ogg",
+    "title": "Bat Flap 4",
+    "category": "creature",
+    "description": "Creature · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_bee_buzz_1.ogg",
+    "title": "Bee Buzz 1",
+    "category": "creature",
+    "description": "Creature · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_bee_buzz_2.ogg",
+    "title": "Bee Buzz 2",
+    "category": "creature",
+    "description": "Creature · 0.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_bee_buzz_3.ogg",
+    "title": "Bee Buzz 3",
+    "category": "creature",
+    "description": "Creature · 0.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_bee_buzz_4.ogg",
+    "title": "Bee Buzz 4",
+    "category": "creature",
+    "description": "Creature · 0.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_cat_meow_1.ogg",
+    "title": "Cat Meow 1",
+    "category": "creature",
+    "description": "Creature · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_cat_meow_2.ogg",
+    "title": "Cat Meow 2",
+    "category": "creature",
+    "description": "Creature · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_cat_meow_3.ogg",
+    "title": "Cat Meow 3",
+    "category": "creature",
+    "description": "Creature · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_cat_meow_4.ogg",
+    "title": "Cat Meow 4",
+    "category": "creature",
+    "description": "Creature · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_creature_die_1.ogg",
+    "title": "Creature Die 1",
+    "category": "creature",
+    "description": "Creature · 1.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_creature_die_2.ogg",
+    "title": "Creature Die 2",
+    "category": "creature",
+    "description": "Creature · 1.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_creature_die_3.ogg",
+    "title": "Creature Die 3",
+    "category": "creature",
+    "description": "Creature · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_creature_die_4.ogg",
+    "title": "Creature Die 4",
+    "category": "creature",
+    "description": "Creature · 1.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_creature_hurt_1.ogg",
+    "title": "Creature Hurt 1",
+    "category": "creature",
+    "description": "Creature · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_creature_creature_hurt_2.ogg",
+    "title": "Creature Hurt 2",
+    "category": "creature",
+    "description": "Creature · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_2021_12_30_moist_alleyway_damp_kick.wav",
+    "title": "2021 12 30 Moist Alleyway   Damp Kick",
+    "category": "drums",
+    "description": "Drums · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_2022_01_08_slowly_being_erased_nice_kick.wav",
+    "title": "2022 01 08 Slowly Being Erased   Nice Kick",
+    "category": "drums",
+    "description": "Drums · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_2022_01_12_floating_through_the_noise_snare.wav",
+    "title": "2022 01 12 Floating Through The Noise   Snare",
+    "category": "drums",
+    "description": "Drums · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_2022_01_19_weighted_blanket_snap.wav",
+    "title": "2022 01 19 Weighted Blanket   Snap",
+    "category": "drums",
+    "description": "Drums · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_2022_02_02_getting_through_the_day_cowbell_snap.wav",
+    "title": "2022 02 02 Getting Through The Day   Cowbell Snap",
+    "category": "drums",
+    "description": "Drums · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_2022_02_09_gravitational_pull_atmo_snare.wav",
+    "title": "2022 02 09 Gravitational Pull   Atmo Snare",
+    "category": "drums",
+    "description": "Drums · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_2022_02_09_gravitational_pull_blip_kick.wav",
+    "title": "2022 02 09 Gravitational Pull   Blip Kick",
+    "category": "drums",
+    "description": "Drums · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_2022_02_16_water_reclamation_station_blip.wav",
+    "title": "2022 02 16 Water Reclamation Station   Blip",
+    "category": "drums",
+    "description": "Drums · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_clap1.wav",
+    "title": "Clap1",
+    "category": "drums",
+    "description": "Drums · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_kick1.wav",
+    "title": "Kick1",
+    "category": "drums",
+    "description": "Drums · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_kick2.wav",
+    "title": "Kick2",
+    "category": "drums",
+    "description": "Drums · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_drums_snare1.wav",
+    "title": "Snare1",
+    "category": "drums",
+    "description": "Drums · 1.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "fx_everyday_props_props_book_close.wav",
+    "title": "Book closing",
+    "category": "everyday-props",
+    "description": "A book closing: a puff of air and a thud of its cover.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_everyday_props_props_box_open.wav",
+    "title": "Box opening",
+    "category": "everyday-props",
+    "description": "A cardboard box opening: two flaps scraping and thumping open.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_everyday_props_props_doorbell.wav",
+    "title": "Doorbell",
+    "category": "everyday-props",
+    "description": "A doorbell: two chime bars, ding and dong.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_everyday_props_props_drip.wav",
+    "title": "Drips",
+    "category": "everyday-props",
+    "description": "Water dripping into a basin: plink, plink.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_everyday_props_props_page_turn.wav",
+    "title": "Page turn",
+    "category": "everyday-props",
+    "description": "A page turning: lifted at the corner, swung over and falling flat.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_everyday_props_props_scissors.wav",
+    "title": "Scissors",
+    "category": "everyday-props",
+    "description": "Scissors sliding and snipping through paper.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_everyday_props_props_shop_bell.wav",
+    "title": "Shop door bell",
+    "category": "everyday-props",
+    "description": "A shop door bell: a small brass bell jingling on its spring.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_everyday_props_props_splash.wav",
+    "title": "Splash",
+    "category": "everyday-props",
+    "description": "Something dropping into water: a plop, a splash and drops falling back.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_foley_foley_card_slide.wav",
+    "title": "Card slide",
+    "category": "foley",
+    "description": "A card slid across a table: a smooth little zip.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_foley_foley_card_touch.wav",
+    "title": "Card touch",
+    "category": "foley",
+    "description": "A stiff card set down: a short, crisp tack.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_foley_foley_fabric_slide.wav",
+    "title": "Fabric slide",
+    "category": "foley",
+    "description": "A cloth swish, soft and airy.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_foley_foley_fabric_touch.wav",
+    "title": "Fabric touch",
+    "category": "foley",
+    "description": "A soft pat and rustle of fabric.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_foley_foley_glass_slide.wav",
+    "title": "Glass slide",
+    "category": "foley",
+    "description": "Glass gliding on a surface, faintly singing.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_foley_foley_glass_touch.wav",
+    "title": "Glass touch",
+    "category": "foley",
+    "description": "A glass clink that rings out.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_foley_foley_paper_slide.wav",
+    "title": "Paper slide",
+    "category": "foley",
+    "description": "Paper sliding across a desk: a soft, dry hiss.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_foley_foley_paper_touch.wav",
+    "title": "Paper touch",
+    "category": "foley",
+    "description": "A sheet of paper handled: a quick crinkle and rustle.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_grass_1.ogg",
+    "title": "Step Grass 1",
+    "category": "footstep",
+    "description": "Footstep · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_grass_2.ogg",
+    "title": "Step Grass 2",
+    "category": "footstep",
+    "description": "Footstep · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_grass_3.ogg",
+    "title": "Step Grass 3",
+    "category": "footstep",
+    "description": "Footstep · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_grass_4.ogg",
+    "title": "Step Grass 4",
+    "category": "footstep",
+    "description": "Footstep · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_gravel_1.ogg",
+    "title": "Step Gravel 1",
+    "category": "footstep",
+    "description": "Footstep · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_gravel_2.ogg",
+    "title": "Step Gravel 2",
+    "category": "footstep",
+    "description": "Footstep · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_gravel_3.ogg",
+    "title": "Step Gravel 3",
+    "category": "footstep",
+    "description": "Footstep · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_gravel_4.ogg",
+    "title": "Step Gravel 4",
+    "category": "footstep",
+    "description": "Footstep · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_heavy_1.ogg",
+    "title": "Step Heavy 1",
+    "category": "footstep",
+    "description": "Footstep · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_heavy_2.ogg",
+    "title": "Step Heavy 2",
+    "category": "footstep",
+    "description": "Footstep · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_heavy_3.ogg",
+    "title": "Step Heavy 3",
+    "category": "footstep",
+    "description": "Footstep · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_heavy_4.ogg",
+    "title": "Step Heavy 4",
+    "category": "footstep",
+    "description": "Footstep · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_metal_1.ogg",
+    "title": "Step Metal 1",
+    "category": "footstep",
+    "description": "Footstep · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_footstep_step_metal_2.ogg",
+    "title": "Step Metal 2",
+    "category": "footstep",
+    "description": "Footstep · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_arrow_hit_1.ogg",
+    "title": "Arrow Hit 1",
+    "category": "hit",
+    "description": "Hit · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_arrow_hit_2.ogg",
+    "title": "Arrow Hit 2",
+    "category": "hit",
+    "description": "Hit · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_arrow_hit_3.ogg",
+    "title": "Arrow Hit 3",
+    "category": "hit",
+    "description": "Hit · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_arrow_hit_4.ogg",
+    "title": "Arrow Hit 4",
+    "category": "hit",
+    "description": "Hit · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_block_1.ogg",
+    "title": "Block 1",
+    "category": "hit",
+    "description": "Hit · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_block_2.ogg",
+    "title": "Block 2",
+    "category": "hit",
+    "description": "Hit · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_block_3.ogg",
+    "title": "Block 3",
+    "category": "hit",
+    "description": "Hit · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_block_4.ogg",
+    "title": "Block 4",
+    "category": "hit",
+    "description": "Hit · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_body_fall_1.ogg",
+    "title": "Body Fall 1",
+    "category": "hit",
+    "description": "Hit · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_body_fall_2.ogg",
+    "title": "Body Fall 2",
+    "category": "hit",
+    "description": "Hit · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_body_fall_3.ogg",
+    "title": "Body Fall 3",
+    "category": "hit",
+    "description": "Hit · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_body_fall_4.ogg",
+    "title": "Body Fall 4",
+    "category": "hit",
+    "description": "Hit · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_crit_1.ogg",
+    "title": "Crit 1",
+    "category": "hit",
+    "description": "Hit · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_hit_crit_2.ogg",
+    "title": "Crit 2",
+    "category": "hit",
+    "description": "Hit · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "fx_impacts_impact_deep_firm.wav",
+    "title": "Impact, deep, on a firm surface",
+    "category": "impacts",
+    "description": "A deep, booming knock: a big object landing on a wooden stage.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_impacts_impact_deep_hard.wav",
+    "title": "Impact, deep, on a hard surface",
+    "category": "impacts",
+    "description": "A deep, hard hit: a crisp crack over a heavy, rumbling low end.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_impacts_impact_deep_soft.wav",
+    "title": "Impact, deep, on a soft surface",
+    "category": "impacts",
+    "description": "A deep, bass-heavy thud: something big landing on something soft.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_impacts_impact_heavy_firm.wav",
+    "title": "Impact, heavy, on a firm surface",
+    "category": "impacts",
+    "description": "A deep, weighty knock: a heavy object landing on a wooden floor.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_impacts_impact_heavy_hard.wav",
+    "title": "Impact, heavy, on a hard surface",
+    "category": "impacts",
+    "description": "A big, solid hit: crisp on top and deep underneath.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_impacts_impact_heavy_soft.wav",
+    "title": "Impact, heavy, on a soft surface",
+    "category": "impacts",
+    "description": "A heavy, muffled thump: weight landing on something soft.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_impacts_impact_light_firm.wav",
+    "title": "Impact, light, on a firm surface",
+    "category": "impacts",
+    "description": "A light wooden tap: a small object set down on a table.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_impacts_impact_light_hard.wav",
+    "title": "Impact, light, on a hard surface",
+    "category": "impacts",
+    "description": "A light, crisp tick: a small, hard object landing on stone.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_achievement_1.ogg",
+    "title": "Achievement 1",
+    "category": "jingle",
+    "description": "Jingle · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_achievement_2.ogg",
+    "title": "Achievement 2",
+    "category": "jingle",
+    "description": "Jingle · 1.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_achievement_3.ogg",
+    "title": "Achievement 3",
+    "category": "jingle",
+    "description": "Jingle · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_achievement_4.ogg",
+    "title": "Achievement 4",
+    "category": "jingle",
+    "description": "Jingle · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_boss_intro_1.ogg",
+    "title": "Boss Intro 1",
+    "category": "jingle",
+    "description": "Jingle · 2.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_boss_intro_2.ogg",
+    "title": "Boss Intro 2",
+    "category": "jingle",
+    "description": "Jingle · 2.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_boss_intro_3.ogg",
+    "title": "Boss Intro 3",
+    "category": "jingle",
+    "description": "Jingle · 2.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_boss_intro_4.ogg",
+    "title": "Boss Intro 4",
+    "category": "jingle",
+    "description": "Jingle · 2.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_checkpoint_1.ogg",
+    "title": "Checkpoint 1",
+    "category": "jingle",
+    "description": "Jingle · 1.1s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_jingle_checkpoint_2.ogg",
+    "title": "Checkpoint 2",
+    "category": "jingle",
+    "description": "Jingle · 1.1s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_curse_1.ogg",
+    "title": "Curse 1",
+    "category": "magic",
+    "description": "Magic · 2.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_curse_2.ogg",
+    "title": "Curse 2",
+    "category": "magic",
+    "description": "Magic · 2.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_curse_3.ogg",
+    "title": "Curse 3",
+    "category": "magic",
+    "description": "Magic · 1.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_curse_4.ogg",
+    "title": "Curse 4",
+    "category": "magic",
+    "description": "Magic · 2.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_dispel_1.ogg",
+    "title": "Dispel 1",
+    "category": "magic",
+    "description": "Magic · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_dispel_2.ogg",
+    "title": "Dispel 2",
+    "category": "magic",
+    "description": "Magic · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_dispel_3.ogg",
+    "title": "Dispel 3",
+    "category": "magic",
+    "description": "Magic · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_dispel_4.ogg",
+    "title": "Dispel 4",
+    "category": "magic",
+    "description": "Magic · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_enchant_1.ogg",
+    "title": "Enchant 1",
+    "category": "magic",
+    "description": "Magic · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_enchant_2.ogg",
+    "title": "Enchant 2",
+    "category": "magic",
+    "description": "Magic · 1.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_enchant_3.ogg",
+    "title": "Enchant 3",
+    "category": "magic",
+    "description": "Magic · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_enchant_4.ogg",
+    "title": "Enchant 4",
+    "category": "magic",
+    "description": "Magic · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_fireball_1.ogg",
+    "title": "Fireball 1",
+    "category": "magic",
+    "description": "Magic · 1.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_fireball_2.ogg",
+    "title": "Fireball 2",
+    "category": "magic",
+    "description": "Magic · 1.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_fireball_3.ogg",
+    "title": "Fireball 3",
+    "category": "magic",
+    "description": "Magic · 1.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_magic_fireball_4.ogg",
+    "title": "Fireball 4",
+    "category": "magic",
+    "description": "Magic · 1.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "fx_mechanical_mechanical_latch_heavy.wav",
+    "title": "Latch, heavy",
+    "category": "mechanical",
+    "description": "A door latch catching: a slide and a solid click home.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_mechanical_mechanical_latch_light.wav",
+    "title": "Latch, light",
+    "category": "mechanical",
+    "description": "A small latch clicking shut, like a cabinet door.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_mechanical_mechanical_lock_heavy.wav",
+    "title": "Lock, heavy",
+    "category": "mechanical",
+    "description": "A deadbolt locking: pins turning, then a heavy clunk.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_mechanical_mechanical_lock_light.wav",
+    "title": "Lock, light",
+    "category": "mechanical",
+    "description": "A small lock turning: pin clicks and a light bolt.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_mechanical_mechanical_ratchet_heavy.wav",
+    "title": "Ratchet, heavy",
+    "category": "mechanical",
+    "description": "A heavier ratchet, slower and deeper clicks.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_mechanical_mechanical_ratchet_light.wav",
+    "title": "Ratchet, light",
+    "category": "mechanical",
+    "description": "A small dial or ratchet turning, quick clicks.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_mechanical_mechanical_shutter_heavy.wav",
+    "title": "Shutter, heavy",
+    "category": "mechanical",
+    "description": "A camera's mirror and shutter: a fuller, slower ka-chunk.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_mechanical_mechanical_shutter_light.wav",
+    "title": "Shutter, light",
+    "category": "mechanical",
+    "description": "A compact camera shutter: a quick ka-chik.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_bird_chirp_1.ogg",
+    "title": "Bird Chirp 1",
+    "category": "nature",
+    "description": "Nature · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_bird_chirp_2.ogg",
+    "title": "Bird Chirp 2",
+    "category": "nature",
+    "description": "Nature · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_bird_chirp_3.ogg",
+    "title": "Bird Chirp 3",
+    "category": "nature",
+    "description": "Nature · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_bird_chirp_4.ogg",
+    "title": "Bird Chirp 4",
+    "category": "nature",
+    "description": "Nature · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_dive_splash_1.ogg",
+    "title": "Dive Splash 1",
+    "category": "nature",
+    "description": "Nature · 1.1s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_dive_splash_2.ogg",
+    "title": "Dive Splash 2",
+    "category": "nature",
+    "description": "Nature · 1.1s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_dive_splash_3.ogg",
+    "title": "Dive Splash 3",
+    "category": "nature",
+    "description": "Nature · 1.1s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_dive_splash_4.ogg",
+    "title": "Dive Splash 4",
+    "category": "nature",
+    "description": "Nature · 1.1s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_leaf_rustle_1.ogg",
+    "title": "Leaf Rustle 1",
+    "category": "nature",
+    "description": "Nature · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_leaf_rustle_2.ogg",
+    "title": "Leaf Rustle 2",
+    "category": "nature",
+    "description": "Nature · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_leaf_rustle_3.ogg",
+    "title": "Leaf Rustle 3",
+    "category": "nature",
+    "description": "Nature · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_leaf_rustle_4.ogg",
+    "title": "Leaf Rustle 4",
+    "category": "nature",
+    "description": "Nature · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_ocean_wave_1.ogg",
+    "title": "Ocean Wave 1",
+    "category": "nature",
+    "description": "Nature · 1.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_ocean_wave_2.ogg",
+    "title": "Ocean Wave 2",
+    "category": "nature",
+    "description": "Nature · 1.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_ocean_wave_3.ogg",
+    "title": "Ocean Wave 3",
+    "category": "nature",
+    "description": "Nature · 1.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_ocean_wave_4.ogg",
+    "title": "Ocean Wave 4",
+    "category": "nature",
+    "description": "Nature · 1.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_rain_burst_1.ogg",
+    "title": "Rain Burst 1",
+    "category": "nature",
+    "description": "Nature · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_rain_burst_2.ogg",
+    "title": "Rain Burst 2",
+    "category": "nature",
+    "description": "Nature · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_rain_burst_3.ogg",
+    "title": "Rain Burst 3",
+    "category": "nature",
+    "description": "Nature · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_rain_burst_4.ogg",
+    "title": "Rain Burst 4",
+    "category": "nature",
+    "description": "Nature · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_rain_loop_1.ogg",
+    "title": "Rain Loop 1",
+    "category": "nature",
+    "description": "Nature · 3.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_rain_loop_2.ogg",
+    "title": "Rain Loop 2",
+    "category": "nature",
+    "description": "Nature · 3.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_rain_loop_3.ogg",
+    "title": "Rain Loop 3",
+    "category": "nature",
+    "description": "Nature · 3.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_rain_loop_4.ogg",
+    "title": "Rain Loop 4",
+    "category": "nature",
+    "description": "Nature · 3.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_stone_drop_1.ogg",
+    "title": "Stone Drop 1",
+    "category": "nature",
+    "description": "Nature · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_nature_stone_drop_2.ogg",
+    "title": "Stone Drop 2",
+    "category": "nature",
+    "description": "Nature · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "fx_pops_pop_large_bubble.wav",
+    "title": "Bubble pop, large",
+    "category": "pops",
+    "description": "A deep, round bubble bloop.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_pops_pop_medium_bubble.wav",
+    "title": "Bubble pop, medium",
+    "category": "pops",
+    "description": "A clean bubble plip with a small one after it.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_pops_pop_small_bubble.wav",
+    "title": "Bubble pop, small",
+    "category": "pops",
+    "description": "A tiny water-bubble blip, light and quick.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_pops_pop_large_in.wav",
+    "title": "Pop in, large",
+    "category": "pops",
+    "description": "A full, round pop with a little puff of air.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_pops_pop_medium_in.wav",
+    "title": "Pop in, medium",
+    "category": "pops",
+    "description": "A round, friendly pop that lifts into place.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_pops_pop_small_in.wav",
+    "title": "Pop in, small",
+    "category": "pops",
+    "description": "A tiny, bright pop that lifts as it appears.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_pops_pop_large_out.wav",
+    "title": "Pop out, large",
+    "category": "pops",
+    "description": "A low, soft pop that sinks away.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_pops_pop_medium_out.wav",
+    "title": "Pop out, medium",
+    "category": "pops",
+    "description": "A soft pop that falls away as something disappears.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_risers_and_fallers_faller_1s_soft.wav",
+    "title": "Faller, 1 s, soft",
+    "category": "risers-and-fallers",
+    "description": "A 1-second soft, airy fall from its peak, descending and settling.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_risers_and_fallers_faller_1s_strong.wav",
+    "title": "Faller, 1 s, strong",
+    "category": "risers-and-fallers",
+    "description": "A 1-second strong, bright fall from its peak, descending and settling.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_risers_and_fallers_faller_2s_soft.wav",
+    "title": "Faller, 2 s, soft",
+    "category": "risers-and-fallers",
+    "description": "A 2-second soft, airy fall from its peak, descending and settling.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_risers_and_fallers_faller_2s_strong.wav",
+    "title": "Faller, 2 s, strong",
+    "category": "risers-and-fallers",
+    "description": "A 2-second strong, bright fall from its peak, descending and settling.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_risers_and_fallers_faller_4s_soft.wav",
+    "title": "Faller, 4 s, soft",
+    "category": "risers-and-fallers",
+    "description": "A 4-second soft, airy fall from its peak, descending and settling.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_risers_and_fallers_faller_4s_strong.wav",
+    "title": "Faller, 4 s, strong",
+    "category": "risers-and-fallers",
+    "description": "A 4-second strong, bright fall from its peak, descending and settling.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_risers_and_fallers_riser_1s_soft.wav",
+    "title": "Riser, 1 s, soft",
+    "category": "risers-and-fallers",
+    "description": "A 1-second soft, airy rise that builds to its peak at the end.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_risers_and_fallers_riser_1s_strong.wav",
+    "title": "Riser, 1 s, strong",
+    "category": "risers-and-fallers",
+    "description": "A 1-second strong, bright rise that builds to its peak at the end.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_bell_01.ogg",
+    "title": "Bell 01",
+    "category": "sfx",
+    "description": "Sfx · 1.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_bell_02.ogg",
+    "title": "Bell 02",
+    "category": "sfx",
+    "description": "Sfx · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_bell_03.ogg",
+    "title": "Bell 03",
+    "category": "sfx",
+    "description": "Sfx · 1.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_dishes_01.ogg",
+    "title": "Dishes 01",
+    "category": "sfx",
+    "description": "Sfx · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_dishes_02.ogg",
+    "title": "Dishes 02",
+    "category": "sfx",
+    "description": "Sfx · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_dishes_03.ogg",
+    "title": "Dishes 03",
+    "category": "sfx",
+    "description": "Sfx · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_dishes_04.ogg",
+    "title": "Dishes 04",
+    "category": "sfx",
+    "description": "Sfx · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_door_01.ogg",
+    "title": "Door 01",
+    "category": "sfx",
+    "description": "Sfx · 2.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_door_02.ogg",
+    "title": "Door 02",
+    "category": "sfx",
+    "description": "Sfx · 2.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_door_close_01.ogg",
+    "title": "Door Close 01",
+    "category": "sfx",
+    "description": "Sfx · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_door_close_02.ogg",
+    "title": "Door Close 02",
+    "category": "sfx",
+    "description": "Sfx · 0.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_door_close_03.ogg",
+    "title": "Door Close 03",
+    "category": "sfx",
+    "description": "Sfx · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_door_close_04.ogg",
+    "title": "Door Close 04",
+    "category": "sfx",
+    "description": "Sfx · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_door_open.ogg",
+    "title": "Door Open",
+    "category": "sfx",
+    "description": "Sfx · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_explosion.ogg",
+    "title": "Explosion",
+    "category": "sfx",
+    "description": "Sfx · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_sfx_glass_01.ogg",
+    "title": "Glass 01",
+    "category": "sfx",
+    "description": "Sfx · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "fx_shape_changes_transform_deflate.wav",
+    "title": "Deflate",
+    "category": "shape-changes",
+    "description": "Air going out of a balloon, its note falling, the neck fluttering.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shape_changes_transform_empty.wav",
+    "title": "Empty",
+    "category": "shape-changes",
+    "description": "Water draining away with a gurgle.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shape_changes_transform_fill.wav",
+    "title": "Fill",
+    "category": "shape-changes",
+    "description": "Water filling a glass, its note rising as it fills.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shape_changes_transform_grow.wav",
+    "title": "Grow",
+    "category": "shape-changes",
+    "description": "Something growing: a swell of air rising, with a stretching creak.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shape_changes_transform_inflate.wav",
+    "title": "Inflate",
+    "category": "shape-changes",
+    "description": "A balloon inflating: air rushing in, its note rising.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shape_changes_transform_morph.wav",
+    "title": "Morph",
+    "category": "shape-changes",
+    "description": "A soft, liquid morph: a shape reshaping itself.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shape_changes_transform_shrink.wav",
+    "title": "Shrink",
+    "category": "shape-changes",
+    "description": "Something shrinking: air falling away, tucking in at the end.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shape_changes_transform_stretch.wav",
+    "title": "Stretch",
+    "category": "shape-changes",
+    "description": "Rubber stretching, squeaking higher as it tightens.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shimmers_shimmer_long_bright.wav",
+    "title": "Shimmer, long, bright",
+    "category": "shimmers",
+    "description": "A long shimmer: a bright cloud of glassy glints.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shimmers_shimmer_long_soft.wav",
+    "title": "Shimmer, long, soft",
+    "category": "shimmers",
+    "description": "A long shimmer: a few soft, glassy glints that ring out gently.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shimmers_shimmer_long_sparkle.wav",
+    "title": "Shimmer, long, sparkle",
+    "category": "shimmers",
+    "description": "A long shimmer: a dense, tinkling sparkle, high and light.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shimmers_shimmer_medium_bright.wav",
+    "title": "Shimmer, medium, bright",
+    "category": "shimmers",
+    "description": "A shimmer: a bright cloud of glassy glints.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shimmers_shimmer_medium_soft.wav",
+    "title": "Shimmer, medium, soft",
+    "category": "shimmers",
+    "description": "A shimmer: a few soft, glassy glints that ring out gently.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shimmers_shimmer_medium_sparkle.wav",
+    "title": "Shimmer, medium, sparkle",
+    "category": "shimmers",
+    "description": "A shimmer: a dense, tinkling sparkle, high and light.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shimmers_shimmer_short_bright.wav",
+    "title": "Shimmer, short, bright",
+    "category": "shimmers",
+    "description": "A short shimmer: a bright cloud of glassy glints.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_shimmers_shimmer_short_soft.wav",
+    "title": "Shimmer, short, soft",
+    "category": "shimmers",
+    "description": "A short shimmer: a few soft, glassy glints that ring out gently.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_swishes_and_zips_swish_hard.wav",
+    "title": "Swish, hard",
+    "category": "swishes-and-zips",
+    "description": "A fast, sharp swish: a thin rod cutting the air.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_swishes_and_zips_swish_medium.wav",
+    "title": "Swish, medium",
+    "category": "swishes-and-zips",
+    "description": "A quick, clean swish through the air, with a little whistle.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_swishes_and_zips_swish_soft.wav",
+    "title": "Swish, soft",
+    "category": "swishes-and-zips",
+    "description": "A soft, thin swish: something light flicked past.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_swishes_and_zips_zip_in_hard.wav",
+    "title": "Zip in, hard",
+    "category": "swishes-and-zips",
+    "description": "A fast, bright zip that lands with a snap.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_swishes_and_zips_zip_in_medium.wav",
+    "title": "Zip in, medium",
+    "category": "swishes-and-zips",
+    "description": "A quick zip in: rising to a stop.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_swishes_and_zips_zip_in_soft.wav",
+    "title": "Zip in, soft",
+    "category": "swishes-and-zips",
+    "description": "Something small zipping gently into place.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_swishes_and_zips_zip_out_hard.wav",
+    "title": "Zip out, hard",
+    "category": "swishes-and-zips",
+    "description": "A fast, bright zip launched away.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_swishes_and_zips_zip_out_medium.wav",
+    "title": "Zip out, medium",
+    "category": "swishes-and-zips",
+    "description": "A quick zip out: off it goes, falling away.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack1.ogg",
+    "title": "Attack1",
+    "category": "vocal",
+    "description": "Vocal · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack10.ogg",
+    "title": "Attack10",
+    "category": "vocal",
+    "description": "Vocal · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack11.ogg",
+    "title": "Attack11",
+    "category": "vocal",
+    "description": "Vocal · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack12.ogg",
+    "title": "Attack12",
+    "category": "vocal",
+    "description": "Vocal · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack2.ogg",
+    "title": "Attack2",
+    "category": "vocal",
+    "description": "Vocal · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack3.ogg",
+    "title": "Attack3",
+    "category": "vocal",
+    "description": "Vocal · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack4.ogg",
+    "title": "Attack4",
+    "category": "vocal",
+    "description": "Vocal · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack5.ogg",
+    "title": "Attack5",
+    "category": "vocal",
+    "description": "Vocal · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack6.ogg",
+    "title": "Attack6",
+    "category": "vocal",
+    "description": "Vocal · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack7.ogg",
+    "title": "Attack7",
+    "category": "vocal",
+    "description": "Vocal · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack8.ogg",
+    "title": "Attack8",
+    "category": "vocal",
+    "description": "Vocal · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_attack9.ogg",
+    "title": "Attack9",
+    "category": "vocal",
+    "description": "Vocal · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_death1.ogg",
+    "title": "Death1",
+    "category": "vocal",
+    "description": "Vocal · 1.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_death10.ogg",
+    "title": "Death10",
+    "category": "vocal",
+    "description": "Vocal · 0.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_death11.ogg",
+    "title": "Death11",
+    "category": "vocal",
+    "description": "Vocal · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_vocal_death12.ogg",
+    "title": "Death12",
+    "category": "vocal",
+    "description": "Vocal · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2021_12_30_moist_alleyway_eee.wav",
+    "title": "2021 12 30 Moist Alleyway   Eee",
+    "category": "weird",
+    "description": "Weird · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2021_12_30_moist_alleyway_wangleline_juicy.wav",
+    "title": "2021 12 30 Moist Alleyway   Wangleline Juicy",
+    "category": "weird",
+    "description": "Weird · 4.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_01_08_slowly_being_erased_stopwatch.wav",
+    "title": "2022 01 08 Slowly Being Erased   Stopwatch",
+    "category": "weird",
+    "description": "Weird · 4.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_02_02_getting_through_the_day_upright_bass.wav",
+    "title": "2022 02 02 Getting Through The Day   Upright Bass",
+    "category": "weird",
+    "description": "Weird · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_02_can_we_just_enjoy_stuff_again_synth_bass.wav",
+    "title": "2022 03 02 Can We Just Enjoy Stuff Again   Synth Bass",
+    "category": "weird",
+    "description": "Weird · 1.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_02_can_we_just_enjoy_stuff_again_synth_brass.wav",
+    "title": "2022 03 02 Can We Just Enjoy Stuff Again   Synth Brass",
+    "category": "weird",
+    "description": "Weird · 2.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_24_a_vacation_from_my_vacation_dat_rhythm.wav",
+    "title": "2022 03 24 A Vacation From My Vacation   Dat Rhythm",
+    "category": "weird",
+    "description": "Weird · 1.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_24_a_vacation_from_my_vacation_synth_bass.wav",
+    "title": "2022 03 24 A Vacation From My Vacation   Synth Bass",
+    "category": "weird",
+    "description": "Weird · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_31_trashland_enjoy_these_noises.wav",
+    "title": "2022 03 31 Trashland   Enjoy These Noises",
+    "category": "weird",
+    "description": "Weird · 1.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_31_trashland_hot_guitar.wav",
+    "title": "2022 03 31 Trashland   Hot Guitar",
+    "category": "weird",
+    "description": "Weird · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_31_trashland_let_s_move_into_uhh.wav",
+    "title": "2022 03 31 Trashland   Let'S Move Into Uhh",
+    "category": "weird",
+    "description": "Weird · 1.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_31_trashland_poopy_butts.wav",
+    "title": "2022 03 31 Trashland   Poopy Butts",
+    "category": "weird",
+    "description": "Weird · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_31_trashland_the_worst_neuro_track_ever.wav",
+    "title": "2022 03 31 Trashland   The Worst Neuro Track Ever",
+    "category": "weird",
+    "description": "Weird · 6.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_weird_2022_03_31_trashland_uwu_featuring_madameberry.wav",
+    "title": "2022 03 31 Trashland   Uwu Featuring Madameberry",
+    "category": "weird",
+    "description": "Weird · 1.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "fx_whooshes_whoosh_fast_hard.wav",
+    "title": "Whoosh, fast and hard",
+    "category": "whooshes",
+    "description": "A fast, crisp whip of air with a bright edge and a little push behind it.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_whooshes_whoosh_fast_medium.wav",
+    "title": "Whoosh, fast and medium",
+    "category": "whooshes",
+    "description": "A quick, clean swish of air with a defined middle.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_whooshes_whoosh_fast_soft.wav",
+    "title": "Whoosh, fast and soft",
+    "category": "whooshes",
+    "description": "A quick, gentle puff of air with a soft edge and no weight.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_whooshes_whoosh_medium_hard.wav",
+    "title": "Whoosh, medium and hard",
+    "category": "whooshes",
+    "description": "A strong rush of air with a bright crack at its peak and weight behind it.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_whooshes_whoosh_medium_medium.wav",
+    "title": "Whoosh, medium and medium",
+    "category": "whooshes",
+    "description": "A balanced swish of air: a clear rise, a defined peak and a smooth fade.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_whooshes_whoosh_medium_soft.wav",
+    "title": "Whoosh, medium and soft",
+    "category": "whooshes",
+    "description": "A smooth, gentle sweep of air that rises and fades without an edge.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_whooshes_whoosh_slow_hard.wav",
+    "title": "Whoosh, slow and hard",
+    "category": "whooshes",
+    "description": "A big, slow rush of air: a deep swell, a bright peak and a long tail.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_whooshes_whoosh_slow_medium.wav",
+    "title": "Whoosh, slow and medium",
+    "category": "whooshes",
+    "description": "A slow, full sweep of air with a gentle swell and a long, settled tail.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_door_open_01.ogg",
+    "title": "Door Open 01",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_hammer_01.ogg",
+    "title": "Hammer 01",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_hammer_02.ogg",
+    "title": "Hammer 02",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_hammer_03.ogg",
+    "title": "Hammer 03",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.2s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_hammer_04.ogg",
+    "title": "Hammer 04",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_keys_01.ogg",
+    "title": "Keys 01",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_keys_02.ogg",
+    "title": "Keys 02",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_keys_03.ogg",
+    "title": "Keys 03",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.5s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_keys_04.ogg",
+    "title": "Keys 04",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.4s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_keys_05.ogg",
+    "title": "Keys 05",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_keys_06.ogg",
+    "title": "Keys 06",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_keys_07.ogg",
+    "title": "Keys 07",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.6s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_lock_open_01.ogg",
+    "title": "Lock Open 01",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.7s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_metal_close_01.ogg",
+    "title": "Metal Close 01",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 0.9s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_metal_falling_01.ogg",
+    "title": "Metal Falling 01",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 1.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_wood_metal_sfx_metal_falling_02.ogg",
+    "title": "Metal Falling 02",
+    "category": "wood_metal_sfx",
+    "description": "Wood_Metal_Sfx · 1.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_bubble_1.ogg",
+    "title": "Bubble 1",
+    "category": "world",
+    "description": "World · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_bubble_2.ogg",
+    "title": "Bubble 2",
+    "category": "world",
+    "description": "World · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_bubble_3.ogg",
+    "title": "Bubble 3",
+    "category": "world",
+    "description": "World · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_bubble_4.ogg",
+    "title": "Bubble 4",
+    "category": "world",
+    "description": "World · 0.3s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_crate_break_1.ogg",
+    "title": "Crate Break 1",
+    "category": "world",
+    "description": "World · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_crate_break_2.ogg",
+    "title": "Crate Break 2",
+    "category": "world",
+    "description": "World · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_crate_break_3.ogg",
+    "title": "Crate Break 3",
+    "category": "world",
+    "description": "World · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_crate_break_4.ogg",
+    "title": "Crate Break 4",
+    "category": "world",
+    "description": "World · 0.8s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_engine_idle_1.ogg",
+    "title": "Engine Idle 1",
+    "category": "world",
+    "description": "World · 3.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_engine_idle_2.ogg",
+    "title": "Engine Idle 2",
+    "category": "world",
+    "description": "World · 3.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_engine_idle_3.ogg",
+    "title": "Engine Idle 3",
+    "category": "world",
+    "description": "World · 3.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "cc0_world_engine_idle_4.ogg",
+    "title": "Engine Idle 4",
+    "category": "world",
+    "description": "World · 3.0s",
+    "source": "Robj1925/free-sfx-library (CC0-1.0)"
+  },
+  {
+    "file": "fx_writing_and_drawing_writing_chalk_draw.wav",
+    "title": "Chalk drawing",
+    "category": "writing-and-drawing",
+    "description": "Chalk on a blackboard, drawing a few long strokes.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_writing_and_drawing_writing_chalk_tick.wav",
+    "title": "Chalk tick",
+    "category": "writing-and-drawing",
+    "description": "Chalk on a blackboard, ticking a box.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_writing_and_drawing_writing_chalk_write.wav",
+    "title": "Chalk writing",
+    "category": "writing-and-drawing",
+    "description": "Chalk on a blackboard, writing a word or two.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_writing_and_drawing_writing_eraser.wav",
+    "title": "Eraser",
+    "category": "writing-and-drawing",
+    "description": "A rubber eraser rubbing out pencil on paper.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_writing_and_drawing_writing_highlighter.wav",
+    "title": "Highlighter",
+    "category": "writing-and-drawing",
+    "description": "A highlighter swept across a line of text.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_writing_and_drawing_writing_marker_draw.wav",
+    "title": "Whiteboard marker drawing",
+    "category": "writing-and-drawing",
+    "description": "A marker on a whiteboard, drawing a few long strokes.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_writing_and_drawing_writing_marker_tick.wav",
+    "title": "Whiteboard marker tick",
+    "category": "writing-and-drawing",
+    "description": "A marker on a whiteboard, ticking a box.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  },
+  {
+    "file": "fx_writing_and_drawing_writing_marker_write.wav",
+    "title": "Whiteboard marker writing",
+    "category": "writing-and-drawing",
+    "description": "A marker on a whiteboard, writing a word or two.",
+    "source": "wyzowl/sfx-kit (CC0-1.0)"
+  }
+]

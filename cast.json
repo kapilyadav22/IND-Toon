@@ -1,0 +1,30 @@
+{
+  "SUNITA": {
+    "ref": "refs/dl_newdelhi_female_2.wav",
+    "tone": "natural"
+  },
+  "HARSH": {
+    "ref": "refs/up_lucknow_male.wav",
+    "tone": "uncle"
+  },
+  "ARYAN": {
+    "ref": "refs/delhi_male.wav",
+    "tone": "crisp"
+  },
+  "DIYA": {
+    "ref": "refs/rajasthan_jaipur_female.wav",
+    "tone": "kid"
+  },
+  "RAGHAV": {
+    "ref": "refs/chandigarh_male.wav",
+    "tone": "natural"
+  },
+  "AARUSH": {
+    "ref": "refs/cartoon_baby.wav",
+    "tone": "natural"
+  },
+  "AJAY": {
+    "ref": "",
+    "tone": "warm"
+  }
+}

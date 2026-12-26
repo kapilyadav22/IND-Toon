@@ -1,0 +1,18 @@
+# Private reference voice & generated caches/renders
+reference.wav
+bg.wav
+takes/
+outputs/
+episodes/
+Preview.mp3
+IND-Toon.mp3
+*.srt
+*.mp4
+refs/mic_*.wav
+
+# Runtime state & caches
+__pycache__/
+*.pyc
+.DS_Store
+.studio_state.json
+.default_settings.json

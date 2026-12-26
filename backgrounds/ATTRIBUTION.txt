@@ -1,0 +1,14 @@
+Background Music & Ambience Library — Attribution
+=================================================
+1. Procedural Ambience Beds (10 tracks):
+   - Generated offline with make_ambience.py (horror, mystery, rain, warm, scifi,
+     campfire, indian_tanpura, ocean_waves, monsoon_night, cartoon_bouncy).
+   - No copyright restrictions.
+
+2. FreePD / SoundSafari CC0-1.0 Music (48 tracks, music_*.mp3):
+   - Source: https://github.com/SoundSafari/CC0-1.0-Music (freepd.com subset)
+   - License: CC0 1.0 Universal (Public Domain Dedication)
+
+3. Free Dark Piano Sound Kit (12 loops, piano_*.wav):
+   - Source: https://github.com/GareBear99/Free-Dark-Piano-Sound-Kit
+   - License: MIT License (https://opensource.org/licenses/MIT)

@@ -1,0 +1,158 @@
+Regional Indian & Cartoon Voice Reference Clips — Attribution
+=============================================================
+Source dataset: Project Vaani (ARTPARK-IISc/VAANI), filtered Hindi subset Aditya02/Vaani-Hindi-raw
+License: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Credit: Project Vaani — Indian Institute of Science (IISc) Bangalore, ARTPARK, Google, and Bhashini.
+Modifications: Selected highest-SNR single-speaker clips (6.5-14s, SNR >= 32-34 dB), applied 75Hz
+high-pass filter, resampled to 24 kHz mono PCM WAV, and loudness-normalized to -18 LUFS.
+
+Total clips: 148
+
+  - cartoon_chipmunk.wav                   | Cartoon Characters | Chipmunk Sidekick    | Squeaky & Fast | 6.43s | SNR ~51.6 dB
+  - cartoon_villain.wav                    | Cartoon Characters | Dramatic Villain     | Bold & Gritty  | 9.64s | SNR ~56.2 dB
+  - cartoon_giant.wav                      | Cartoon Characters | Goofy Giant / Ogre   | Deep & Boomy   | 9.76s | SNR ~58.4 dB
+  - cartoon_uncle.wav                      | Cartoon Characters | Grumpy Comic Chacha  | Nasal & Slow   | 7.12s | SNR ~43.2 dB
+  - cartoon_kid.wav                        | Cartoon Characters | Playful Cartoon Kid  | Bouncy & Bright | 8.29s | SNR ~38.8 dB
+  - cartoon_robot.wav                      | Cartoon Characters | Retro Toy Robot      | Metallic Synth | 7.53s | SNR ~39.1 dB
+  - cartoon_baby.wav                       | Cartoon Characters | Tiny Mouse / Baby    | High & Cute    | 9.37s | SNR ~49.8 dB
+  - cartoon_goofy.wav                      | Cartoon Characters | Wobbly Goofy Alien   | Quirky Vibrato | 7.81s | SNR ~39.0 dB
+  - ap_anantpur_female.wav                 | Andhra Pradesh     | Anantpur             | Female         | 9.94s | SNR ~49.7 dB
+  - ap_anantpur_male.wav                   | Andhra Pradesh     | Anantpur             | Male           | 10.51s | SNR ~40.2 dB
+  - br_araria_female.wav                   | Bihar              | Araria               | Female         | 10.38s | SNR ~56.7 dB
+  - br_araria_male.wav                     | Bihar              | Araria               | Male           | 6.86s | SNR ~46.7 dB
+  - br_begusarai_female.wav                | Bihar              | Begusarai            | Female         | 9.94s | SNR ~47.3 dB
+  - br_begusarai_male.wav                  | Bihar              | Begusarai            | Male           | 7.32s | SNR ~60.6 dB
+  - br_darbhanga_male.wav                  | Bihar              | Darbhanga            | Male           | 8.66s | SNR ~38.0 dB
+  - br_eastchamparan_female.wav            | Bihar              | East Champaran       | Female         | 12.08s | SNR ~46.1 dB
+  - br_eastchamparan_male.wav              | Bihar              | East Champaran       | Male           | 8.69s | SNR ~49.3 dB
+  - br_gaya_female.wav                     | Bihar              | Gaya                 | Female         | 8.84s | SNR ~47.1 dB
+  - br_gopalganj_female.wav                | Bihar              | Gopalganj            | Female         | 7.67s | SNR ~46.0 dB
+  - br_gopalganj_male.wav                  | Bihar              | Gopalganj            | Male           | 11.69s | SNR ~79.0 dB
+  - br_jahanabad_female.wav                | Bihar              | Jahanabad            | Female         | 10.25s | SNR ~48.8 dB
+  - br_jahanabad_male.wav                  | Bihar              | Jahanabad            | Male           | 10.13s | SNR ~47.1 dB
+  - br_jamui_female.wav                    | Bihar              | Jamui                | Female         | 8.44s | SNR ~107.9 dB
+  - br_jamui_male.wav                      | Bihar              | Jamui                | Male           | 7.89s | SNR ~95.8 dB
+  - br_kishanganj_female.wav               | Bihar              | Kishanganj           | Female         | 6.97s | SNR ~74.5 dB
+  - br_kishanganj_male.wav                 | Bihar              | Kishanganj           | Male           | 7.06s | SNR ~65.8 dB
+  - br_madhepura_female.wav                | Bihar              | Madhepura            | Female         | 11.06s | SNR ~39.6 dB
+  - br_madhepura_male.wav                  | Bihar              | Madhepura            | Male           | 9.35s | SNR ~39.0 dB
+  - br_muzaffarpur_female.wav              | Bihar              | Muzaffarpur          | Female         | 6.69s | SNR ~35.5 dB
+  - br_muzaffarpur_male.wav                | Bihar              | Muzaffarpur          | Male           | 8.16s | SNR ~68.2 dB
+  - br_patna_female.wav                    | Bihar              | Patna                | Female         | 9.96s | SNR ~40.2 dB
+  - br_patna_male.wav                      | Bihar              | Patna                | Male           | 6.92s | SNR ~48.6 dB
+  - br_purnia_female.wav                   | Bihar              | Purnia               | Female         | 7.94s | SNR ~42.7 dB
+  - br_samastipur_female.wav               | Bihar              | Samastipur           | Female         | 8.26s | SNR ~41.3 dB
+  - br_samastipur_male.wav                 | Bihar              | Samastipur           | Male           | 12.01s | SNR ~50.5 dB
+  - br_saran_female.wav                    | Bihar              | Saran                | Female         | 10.98s | SNR ~73.3 dB
+  - br_sitamarhi_female.wav                | Bihar              | Sitamarhi            | Female         | 7.20s | SNR ~103.2 dB
+  - br_sitamarhi_male.wav                  | Bihar              | Sitamarhi            | Male           | 10.06s | SNR ~56.8 dB
+  - br_supaul_female.wav                   | Bihar              | Supaul               | Female         | 9.67s | SNR ~92.5 dB
+  - br_supaul_male.wav                     | Bihar              | Supaul               | Male           | 12.35s | SNR ~66.2 dB
+  - ch_chandigarh_female.wav               | Chandigarh         | Chandigarh           | Female         | 9.84s | SNR ~38.7 dB
+  - ch_chandigarh_female_2.wav             | Chandigarh         | Chandigarh           | Female         | 6.64s | SNR ~64.8 dB
+  - ch_chandigarh_male.wav                 | Chandigarh         | Chandigarh           | Male           | 6.58s | SNR ~41.8 dB
+  - ch_chandigarh_male_2.wav               | Chandigarh         | Chandigarh           | Male           | 8.98s | SNR ~35.4 dB
+  - chandigarh_female.wav                  | Chandigarh         | Chandigarh           | Female         | 7.67s | SNR ~39.3 dB
+  - chandigarh_male.wav                    | Chandigarh         | Chandigarh           | Male           | 8.04s | SNR ~39.0 dB
+  - cg_balrampur_female.wav                | Chhattisgarh       | Balrampur            | Female         | 8.31s | SNR ~98.7 dB
+  - cg_balrampur_male.wav                  | Chhattisgarh       | Balrampur            | Male           | 8.64s | SNR ~107.1 dB
+  - cg_bastar_female.wav                   | Chhattisgarh       | Bastar               | Female         | 11.81s | SNR ~43.7 dB
+  - cg_bastar_male.wav                     | Chhattisgarh       | Bastar               | Male           | 11.11s | SNR ~32.5 dB
+  - cg_bilaspur_female.wav                 | Chhattisgarh       | Bilaspur             | Female         | 8.46s | SNR ~41.3 dB
+  - cg_jashpur_female.wav                  | Chhattisgarh       | Jashpur              | Female         | 9.06s | SNR ~41.9 dB
+  - cg_korba_female.wav                    | Chhattisgarh       | Korba                | Female         | 10.60s | SNR ~55.4 dB
+  - cg_korba_male.wav                      | Chhattisgarh       | Korba                | Male           | 7.89s | SNR ~41.7 dB
+  - cg_raigarh_male.wav                    | Chhattisgarh       | Raigarh              | Male           | 9.24s | SNR ~36.0 dB
+  - cg_raipur_female.wav                   | Chhattisgarh       | Raipur               | Female         | 8.08s | SNR ~44.7 dB
+  - cg_rajnandgaon_female.wav              | Chhattisgarh       | Rajnandgaon          | Female         | 10.83s | SNR ~38.1 dB
+  - cg_rajnandgaon_male.wav                | Chhattisgarh       | Rajnandgaon          | Male           | 7.04s | SNR ~41.8 dB
+  - cg_sukma_female.wav                    | Chhattisgarh       | Sukma                | Female         | 7.20s | SNR ~58.5 dB
+  - delhi_female.wav                       | Delhi              | New Delhi            | Female         | 7.23s | SNR ~51.6 dB
+  - delhi_male.wav                         | Delhi              | New Delhi            | Male           | 7.53s | SNR ~39.1 dB
+  - dl_newdelhi_female.wav                 | Delhi              | New Delhi            | Female         | 7.15s | SNR ~60.4 dB
+  - dl_newdelhi_female_2.wav               | Delhi              | New Delhi            | Female         | 7.77s | SNR ~62.1 dB
+  - dl_newdelhi_male.wav                   | Delhi              | New Delhi            | Male           | 8.00s | SNR ~34.1 dB
+  - ga_northsouthgoa_female.wav            | Goa                | North/South Goa      | Female         | 9.51s | SNR ~54.4 dB
+  - ga_northsouthgoa_male.wav              | Goa                | North/South Goa      | Male           | 8.61s | SNR ~35.6 dB
+  - gj_gandhinagar_female.wav              | Gujarat            | Gandhinagar          | Female         | 7.89s | SNR ~35.5 dB
+  - gj_valsad_female.wav                   | Gujarat            | Valsad               | Female         | 9.06s | SNR ~37.0 dB
+  - hr_charkhidadri_female.wav             | Haryana            | Charkhi Dadri        | Female         | 6.59s | SNR ~36.4 dB
+  - hr_charkhidadri_female_2.wav           | Haryana            | Charkhi Dadri        | Female         | 7.71s | SNR ~37.1 dB
+  - hr_charkhidadri_male.wav               | Haryana            | Charkhi Dadri        | Male           | 9.36s | SNR ~44.1 dB
+  - hr_charkhidadri_male_2.wav             | Haryana            | Charkhi Dadri        | Male           | 9.17s | SNR ~44.2 dB
+  - haryana_jhajjar_male.wav               | Haryana            | Jhajjar              | Male           | 8.27s | SNR ~33.2 dB
+  - hr_jhajjar_female.wav                  | Haryana            | Jhajjar              | Female         | 6.96s | SNR ~55.0 dB
+  - hr_jhajjar_male.wav                    | Haryana            | Jhajjar              | Male           | 6.96s | SNR ~65.1 dB
+  - haryana_rohtak_female.wav              | Haryana            | Rohtak               | Female         | 9.86s | SNR ~49.8 dB
+  - hr_rohtak_female.wav                   | Haryana            | Rohtak               | Female         | 7.36s | SNR ~37.2 dB
+  - himachal_shimla_female.wav             | Himachal Pradesh   | Shimla               | Female         | 7.04s | SNR ~48.5 dB
+  - himachal_shimla_male.wav               | Himachal Pradesh   | Shimla               | Male           | 8.96s | SNR ~56.2 dB
+  - hp_shimla_female.wav                   | Himachal Pradesh   | Shimla               | Female         | 7.87s | SNR ~37.0 dB
+  - hp_shimla_male.wav                     | Himachal Pradesh   | Shimla               | Male           | 8.19s | SNR ~37.3 dB
+  - jh_deoghar_female.wav                  | Jharkhand          | Deoghar              | Female         | 6.75s | SNR ~42.0 dB
+  - jh_deoghar_female_2.wav                | Jharkhand          | Deoghar              | Female         | 7.62s | SNR ~45.7 dB
+  - jh_deoghar_male.wav                    | Jharkhand          | Deoghar              | Male           | 7.71s | SNR ~35.0 dB
+  - jh_garhwa_female.wav                   | Jharkhand          | Garhwa               | Female         | 8.00s | SNR ~39.8 dB
+  - jh_jamtara_female.wav                  | Jharkhand          | Jamtara              | Female         | 6.81s | SNR ~41.4 dB
+  - jh_jamtara_male.wav                    | Jharkhand          | Jamtara              | Male           | 9.74s | SNR ~101.8 dB
+  - jh_palamu_female.wav                   | Jharkhand          | Palamu               | Female         | 6.55s | SNR ~43.8 dB
+  - jh_ranchi_female.wav                   | Jharkhand          | Ranchi               | Female         | 10.86s | SNR ~53.6 dB
+  - jh_sahebganj_female.wav                | Jharkhand          | Sahebganj            | Female         | 8.14s | SNR ~45.8 dB
+  - mp_bhopal_female.wav                   | Madhya Pradesh     | Bhopal               | Female         | 8.45s | SNR ~41.1 dB
+  - mp_bhopal_female_2.wav                 | Madhya Pradesh     | Bhopal               | Female         | 8.66s | SNR ~39.0 dB
+  - mp_bhopal_female_3.wav                 | Madhya Pradesh     | Bhopal               | Female         | 7.99s | SNR ~41.6 dB
+  - mp_bhopal_male.wav                     | Madhya Pradesh     | Bhopal               | Male           | 8.58s | SNR ~58.4 dB
+  - mp_bhopal_male_2.wav                   | Madhya Pradesh     | Bhopal               | Male           | 6.65s | SNR ~53.9 dB
+  - mp_dhar_male.wav                       | Madhya Pradesh     | Dhar                 | Male           | 7.07s | SNR ~35.6 dB
+  - mp_katni_female.wav                    | Madhya Pradesh     | Katni                | Female         | 7.03s | SNR ~38.2 dB
+  - mp_katni_male.wav                      | Madhya Pradesh     | Katni                | Male           | 7.51s | SNR ~41.1 dB
+  - mh_chandrapur_male.wav                 | Maharashtra        | Chandrapur           | Male           | 8.85s | SNR ~46.7 dB
+  - mh_mumbaisuburban_female.wav           | Maharashtra        | Mumbai Suburban      | Female         | 8.39s | SNR ~55.1 dB
+  - mh_mumbaisuburban_male.wav             | Maharashtra        | Mumbai Suburban      | Male           | 7.53s | SNR ~34.2 dB
+  - od_sambalpur_female.wav                | Odisha             | Sambalpur            | Female         | 9.15s | SNR ~41.8 dB
+  - pb_fazilka_female.wav                  | Punjab             | Fazilka              | Female         | 8.41s | SNR ~45.0 dB
+  - pb_fazilka_female_2.wav                | Punjab             | Fazilka              | Female         | 8.68s | SNR ~56.3 dB
+  - pb_fazilka_female_3.wav                | Punjab             | Fazilka              | Female         | 6.65s | SNR ~35.8 dB
+  - pb_fazilka_male.wav                    | Punjab             | Fazilka              | Male           | 7.23s | SNR ~36.6 dB
+  - pb_kapurthala_female.wav               | Punjab             | Kapurthala           | Female         | 6.71s | SNR ~56.7 dB
+  - pb_pathankot_female.wav                | Punjab             | Pathankot            | Female         | 7.41s | SNR ~33.5 dB
+  - pb_pathankot_female_2.wav              | Punjab             | Pathankot            | Female         | 7.77s | SNR ~51.2 dB
+  - pb_pathankot_female_3.wav              | Punjab             | Pathankot            | Female         | 6.97s | SNR ~49.7 dB
+  - pb_pathankot_male.wav                  | Punjab             | Pathankot            | Male           | 7.64s | SNR ~41.8 dB
+  - rj_bikaner_male.wav                    | Rajasthan          | Bikaner              | Male           | 6.54s | SNR ~41.7 dB
+  - rj_bikaner_male_2.wav                  | Rajasthan          | Bikaner              | Male           | 7.73s | SNR ~34.5 dB
+  - rj_bikaner_male_3.wav                  | Rajasthan          | Bikaner              | Male           | 9.38s | SNR ~47.8 dB
+  - rj_bikaner_male_4.wav                  | Rajasthan          | Bikaner              | Male           | 7.25s | SNR ~40.8 dB
+  - rajasthan_jaipur_female.wav            | Rajasthan          | Jaipur               | Female         | 8.88s | SNR ~38.8 dB
+  - rajasthan_jaipur_male.wav              | Rajasthan          | Jaipur               | Male           | 6.77s | SNR ~43.2 dB
+  - rj_jaipur_female.wav                   | Rajasthan          | Jaipur               | Female         | 7.15s | SNR ~54.3 dB
+  - rj_jaipur_female_2.wav                 | Rajasthan          | Jaipur               | Female         | 9.59s | SNR ~34.2 dB
+  - rj_jaipur_female_3.wav                 | Rajasthan          | Jaipur               | Female         | 7.36s | SNR ~37.4 dB
+  - rj_jaipur_male.wav                     | Rajasthan          | Jaipur               | Male           | 9.85s | SNR ~42.0 dB
+  - rj_jaipur_male_2.wav                   | Rajasthan          | Jaipur               | Male           | 9.26s | SNR ~41.9 dB
+  - up_budaun_female.wav                   | Uttar Pradesh      | Budaun               | Female         | 8.34s | SNR ~44.8 dB
+  - up_etah_female.wav                     | Uttar Pradesh      | Etah                 | Female         | 10.52s | SNR ~49.0 dB
+  - up_etah_male.wav                       | Uttar Pradesh      | Etah                 | Male           | 9.11s | SNR ~43.2 dB
+  - up_ghazipur_female.wav                 | Uttar Pradesh      | Ghazipur             | Female         | 8.58s | SNR ~35.7 dB
+  - up_ghazipur_male.wav                   | Uttar Pradesh      | Ghazipur             | Male           | 6.51s | SNR ~32.3 dB
+  - up_gorakhpur_female.wav                | Uttar Pradesh      | Gorakhpur            | Female         | 8.21s | SNR ~59.1 dB
+  - up_gorakhpur_male.wav                  | Uttar Pradesh      | Gorakhpur            | Male           | 7.61s | SNR ~97.4 dB
+  - up_hamirpur_male.wav                   | Uttar Pradesh      | Hamirpur             | Male           | 8.98s | SNR ~106.3 dB
+  - up_jalaun_female.wav                   | Uttar Pradesh      | Jalaun               | Female         | 8.63s | SNR ~47.7 dB
+  - up_jalaun_male.wav                     | Uttar Pradesh      | Jalaun               | Male           | 11.10s | SNR ~54.5 dB
+  - up_jyotibaphulenagar_female.wav        | Uttar Pradesh      | Jyotiba Phule Nagar  | Female         | 8.52s | SNR ~107.6 dB
+  - up_lalitpur_male.wav                   | Uttar Pradesh      | Lalitpur             | Male           | 8.13s | SNR ~41.7 dB
+  - up_lucknow_female.wav                  | Uttar Pradesh      | Lucknow              | Female         | 8.61s | SNR ~39.6 dB
+  - up_lucknow_male.wav                    | Uttar Pradesh      | Lucknow              | Male           | 6.51s | SNR ~45.5 dB
+  - up_muzaffarnagar_female.wav            | Uttar Pradesh      | Muzaffarnagar        | Female         | 6.60s | SNR ~37.3 dB
+  - up_muzaffarnagar_male.wav              | Uttar Pradesh      | Muzaffarnagar        | Male           | 9.76s | SNR ~72.4 dB
+  - up_saharanpur_female.wav               | Uttar Pradesh      | Saharanpur           | Female         | 7.67s | SNR ~39.0 dB
+  - up_saharanpur_male.wav                 | Uttar Pradesh      | Saharanpur           | Male           | 10.00s | SNR ~39.6 dB
+  - up_saharanpur_male_2.wav               | Uttar Pradesh      | Saharanpur           | Male           | 8.30s | SNR ~52.3 dB
+  - up_shamli_male.wav                     | Uttar Pradesh      | Shamli               | Male           | 7.59s | SNR ~32.6 dB
+  - up_varanasi_female.wav                 | Uttar Pradesh      | Varanasi             | Female         | 8.54s | SNR ~42.7 dB
+  - up_varanasi_male.wav                   | Uttar Pradesh      | Varanasi             | Male           | 7.18s | SNR ~26.0 dB
+  - uk_tehrigarhwal_female.wav             | Uttarakhand        | Tehri Garhwal        | Female         | 8.39s | SNR ~51.0 dB
+  - uk_tehrigarhwal_male.wav               | Uttarakhand        | Tehri Garhwal        | Male           | 8.45s | SNR ~32.0 dB
+  - uk_uttarkashi_female.wav               | Uttarakhand        | Uttarkashi           | Female         | 12.11s | SNR ~89.5 dB
+  - uk_uttarkashi_male.wav                 | Uttarakhand        | Uttarkashi           | Male           | 7.33s | SNR ~101.4 dB
