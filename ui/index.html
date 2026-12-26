@@ -704,6 +704,7 @@ const TONE_DESCS = {
 };
 
 const RECIPES = [
+  { name: 'GenAI Explainer', tone: 'warm', bg: 'backgrounds/music_elevate_inspirate.mp3', bg2: '', bg_volume: 0.14, bg2_volume: 0.10, pause: 0.28, tail: 1.5 },
   { name: 'Horror Night', tone: 'deep', bg: 'backgrounds/horror.wav', bg2: 'backgrounds/rain.wav', bg_volume: 0.24, bg2_volume: 0.12, pause: 0.45, tail: 2.5 },
   { name: 'Cartoon Comedy', tone: 'chipmunk', bg: 'backgrounds/cartoon_bouncy.wav', bg2: '', bg_volume: 0.16, bg2_volume: 0.10, pause: 0.14, tail: 1.0 },
   { name: 'Noir Mystery', tone: 'warm', bg: 'backgrounds/mystery.wav', bg2: '', bg_volume: 0.20, bg2_volume: 0.12, pause: 0.38, tail: 2.0 },
@@ -1893,6 +1894,7 @@ function collectSettings() {
 function renderAbOptions() {
   const g = $('abGrid'); if (!g) return; g.innerHTML = '';
   const opts = [
+    { label: 'GenAI Explainer', tone: 'warm', bg: 'backgrounds/music_elevate_inspirate.mp3', bg_volume: 0.14, pause: 0.28, tail: 1.5 },
     { label: 'Horror Night', tone: 'deep', bg: 'backgrounds/horror.wav', bg_volume: 0.24, pause: 0.45, tail: 2.5 },
     { label: 'Cartoon Comedy', tone: 'chipmunk', bg: 'backgrounds/cartoon_bouncy.wav', bg_volume: 0.16, pause: 0.14, tail: 1.0 },
     { label: 'Noir Mystery', tone: 'warm', bg: 'backgrounds/mystery.wav', bg_volume: 0.20, pause: 0.38, tail: 2.0 },

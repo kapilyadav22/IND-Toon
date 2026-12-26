@@ -26,5 +26,17 @@
   "AJAY": {
     "ref": "",
     "tone": "warm"
+  },
+  "VIKRAM": {
+    "ref": "refs/mp_bhopal_male.wav",
+    "tone": "warm"
+  },
+  "MUNGO": {
+    "ref": "refs/cartoon_goofy.wav",
+    "tone": "natural"
+  },
+  "CHANGU": {
+    "ref": "refs/cartoon_chipmunk.wav",
+    "tone": "natural"
   }
 }
