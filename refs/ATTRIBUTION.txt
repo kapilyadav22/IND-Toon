@@ -156,3 +156,27 @@ Total clips: 148
   - uk_tehrigarhwal_male.wav               | Uttarakhand        | Tehri Garhwal        | Male           | 8.45s | SNR ~32.0 dB
   - uk_uttarkashi_female.wav               | Uttarakhand        | Uttarkashi           | Female         | 12.11s | SNR ~89.5 dB
   - uk_uttarkashi_male.wav                 | Uttarakhand        | Uttarkashi           | Male           | 7.33s | SNR ~101.4 dB
+
+--- Global & Broadcast Studio Narrator References (added 2026-12-26) ---
+- studio_male_baritone_deep.wav (HiFi-TTS speaker 6097, LibriVox Public Domain, 44.1kHz -> 24kHz)
+- studio_male_narrator_boss.wav (HiFi-TTS speaker 9017, LibriVox Public Domain, 44.1kHz -> 24kHz)
+- studio_announcer_booming.wav (Derived broadcast baritone EQ/pitch from HiFi-TTS 6097)
+- studio_female_deep_pro.wav (HiFi-TTS speaker 11614, LibriVox Public Domain, 44.1kHz -> 24kHz)
+- studio_female_narrator_warm.wav (HiFi-TTS speaker 8051, LibriVox Public Domain, 44.1kHz -> 24kHz)
+- studio_female_story_alt.wav (HiFi-TTS speaker 11614 alt, LibriVox Public Domain, 44.1kHz -> 24kHz)
+- studio_female_anchor_crisp.wav (LibriTTS-R dev.clean speaker 84, CC BY 4.0)
+- studio_hindi_male_reel_host.wav (Studio-mastered derivative of Project Vaani mp_bhopal_male.wav, CC BY 4.0)
+- studio_hindi_announcer_booming.wav (Derived booming broadcast announcer from Project Vaani mp_bhopal_male.wav, CC BY 4.0)
+- studio_hindi_female_pro_clear.wav (Studio-mastered derivative of Project Vaani mp_bhopal_female.wav, CC BY 4.0)
+
+--- Studio-Recorded IIT Madras IndicTTS-Hindi & Top Regional Pro Masters ---
+- indictts_hindi_male_studio_pro.wav, indictts_hindi_male_reel_host.wav, indictts_hindi_male_deep_boss.wav (SPRINGLab/IndicTTS-Hindi, 48kHz->24kHz, IIT Madras Open Dataset)
+- indictts_hindi_female_studio_pro.wav, indictts_hindi_female_reel_host.wav, indictts_hindi_female_crisp_doc.wav (SPRINGLab/IndicTTS-Hindi, 48kHz->24kHz, IIT Madras Open Dataset)
+- pro_hindi_male_1_up_gorakhpur.wav (Pro broadcast master of Project Vaani up_gorakhpur_male.wav, CC BY 4.0)
+- pro_hindi_male_2_uk_uttarkashi.wav (Pro broadcast master of Project Vaani uk_uttarkashi_male.wav, CC BY 4.0)
+- pro_hindi_male_3_br_jamui.wav (Pro broadcast master of Project Vaani br_jamui_male.wav, CC BY 4.0)
+- pro_hindi_male_4_up_hamirpur.wav (Pro broadcast master of Project Vaani up_hamirpur_male.wav, CC BY 4.0)
+- pro_hindi_female_1_br_jamui.wav (Pro broadcast master of Project Vaani br_jamui_female.wav, CC BY 4.0)
+- pro_hindi_female_2_up_jyotibaphulenagar.wav (Pro broadcast master of Project Vaani up_jyotibaphulenagar_female.wav, CC BY 4.0)
+- pro_hindi_female_3_br_supaul.wav (Pro broadcast master of Project Vaani br_supaul_female.wav, CC BY 4.0)
+- pro_hindi_female_4_cg_balrampur.wav (Pro broadcast master of Project Vaani cg_balrampur_female.wav, CC BY 4.0)

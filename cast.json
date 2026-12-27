@@ -28,15 +28,19 @@
     "tone": "warm"
   },
   "VIKRAM": {
-    "ref": "refs/mp_bhopal_male.wav",
-    "tone": "warm"
+    "ref": "refs/uk_uttarkashi_male.wav",
+    "tone": "pro_host"
   },
-  "MUNGO": {
-    "ref": "refs/cartoon_goofy.wav",
+  "MANGOO": {
+    "ref": "refs/cartoon_kid.wav",
     "tone": "natural"
   },
   "CHANGU": {
-    "ref": "refs/cartoon_chipmunk.wav",
+    "ref": "refs/cartoon_baby.wav",
     "tone": "natural"
+  },
+  "SOUNDBOX": {
+    "ref": "refs/uk_uttarkashi_female.wav",
+    "tone": ""
   }
 }

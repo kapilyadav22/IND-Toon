@@ -1734,5 +1734,25 @@
     "speaker_id": "NA",
     "shard": "train-00390.parquet",
     "source": "Project Vaani (CC BY 4.0)"
+  },
+  {
+    "file": "mic_professional.wav",
+    "state": "Custom Recordings",
+    "district": "Professional",
+    "gender": "Mic Recording",
+    "duration": 5.07,
+    "snr_db": 45.0,
+    "active_pct": 85.0,
+    "source": "Recorded in Voice Studio (cleaned & normalized)"
+  },
+  {
+    "file": "mic_professional_2.wav",
+    "state": "Custom Recordings",
+    "district": "Professional",
+    "gender": "Mic Recording",
+    "duration": 7.71,
+    "snr_db": 45.0,
+    "active_pct": 85.0,
+    "source": "Recorded in Voice Studio (cleaned & normalized)"
   }
 ]

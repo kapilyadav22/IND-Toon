@@ -53,6 +53,9 @@ TONE_PRESETS = {
     'robot': dict(warmth=-2.0, brightness=2.0, pitch=0.0, speed=1.0, reverb=0.04, highpass=280, lowpass=3800, compress=True, extra_af='aphaser=in_gain=0.6:out_gain=0.8:delay=3.0:decay=0.4:speed=1.5,flanger=delay=4:depth=3:speed=1.2'),
     'villain': dict(warmth=5.5, brightness=3.0, pitch=-3.0, speed=0.93, reverb=0.18, highpass=60, lowpass=10000, compress=True, extra_af=None),
     'uncle': dict(warmth=2.0, brightness=-1.0, pitch=-1.2, speed=0.95, reverb=0.05, highpass=90, lowpass=8000, compress=True, extra_af='equalizer=f=1150:t=q:w=1.8:g=6'),
+    # Dominant broadcast / Reels host presets
+    'announcer_boss': dict(warmth=6.0, brightness=3.5, pitch=-2.4, speed=0.95, reverb=0.10, highpass=55, lowpass=10500, compress=True, extra_af='equalizer=f=105:t=q:w=1.0:g=5.0,equalizer=f=310:t=q:w=1.4:g=-3.0,equalizer=f=3100:t=q:w=1.1:g=3.8,acompressor=threshold=-22dB:ratio=4.0:attack=6:release=130:makeup=3.5'),
+    'pro_host': dict(warmth=2.5, brightness=3.2, pitch=0.0, speed=1.03, reverb=0.03, highpass=75, lowpass=12000, compress=True, extra_af='equalizer=f=290:t=q:w=1.4:g=-2.0,equalizer=f=3400:t=q:w=1.1:g=2.8'),
 }
 
 
